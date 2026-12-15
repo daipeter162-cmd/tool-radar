@@ -1,225 +1,225 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "github": {
     "AI Agent": {
       "DietrichGebert/ponytail": {
-        "stars": 212970,
+        "stars": 213828,
         "url": "https://github.com/DietrichGebert/ponytail"
       },
       "Shubhamsaboo/awesome-llm-apps": {
-        "stars": 148073,
+        "stars": 148175,
         "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
       },
       "earendil-works/pi": {
-        "stars": 127110,
+        "stars": 127268,
         "url": "https://github.com/earendil-works/pi"
       },
       "browser-use/browser-use": {
-        "stars": 123454,
+        "stars": 123597,
         "url": "https://github.com/browser-use/browser-use"
       },
       "Panniantong/Agent-Reach": {
-        "stars": 120258,
+        "stars": 120610,
         "url": "https://github.com/Panniantong/Agent-Reach"
       },
       "nexu-io/open-design": {
-        "stars": 112212,
+        "stars": 112344,
         "url": "https://github.com/nexu-io/open-design"
       },
       "google-gemini/gemini-cli": {
-        "stars": 109963,
+        "stars": 110001,
         "url": "https://github.com/google-gemini/gemini-cli"
       },
       "karpathy/autoresearch": {
-        "stars": 102271,
+        "stars": 102369,
         "url": "https://github.com/karpathy/autoresearch"
       },
       "unclecode/crawl4ai": {
-        "stars": 88990,
+        "stars": 89037,
         "url": "https://github.com/unclecode/crawl4ai"
       },
+      "OpenMontageInc/OpenMontage": {
+        "stars": 88556,
+        "url": "https://github.com/OpenMontageInc/OpenMontage"
+      },
       "mvanhorn/last30days-skill": {
-        "stars": 84361,
+        "stars": 84736,
         "url": "https://github.com/mvanhorn/last30days-skill"
       },
       "microsoft/ai-agents-for-beginners": {
-        "stars": 83187,
+        "stars": 83274,
         "url": "https://github.com/microsoft/ai-agents-for-beginners"
       },
       "dair-ai/Prompt-Engineering-Guide": {
-        "stars": 80796,
+        "stars": 80822,
         "url": "https://github.com/dair-ai/Prompt-Engineering-Guide"
       },
       "openbq-org/OpenBB": {
-        "stars": 76358,
+        "stars": 76382,
         "url": "https://github.com/openbq-org/OpenBB"
       },
       "thedaviddias/Front-End-Checklist": {
-        "stars": 75013,
+        "stars": 75022,
         "url": "https://github.com/thedaviddias/Front-End-Checklist"
       },
       "mem0ai/mem0": {
-        "stars": 70481,
+        "stars": 70533,
         "url": "https://github.com/mem0ai/mem0"
       },
-      "upstash/context7": {
-        "stars": 66395,
-        "url": "https://github.com/upstash/context7"
-      },
       "coreyhaines31/marketingskills": {
-        "stars": 66269,
+        "stars": 66514,
         "url": "https://github.com/coreyhaines31/marketingskills"
       },
+      "upstash/context7": {
+        "stars": 66462,
+        "url": "https://github.com/upstash/context7"
+      },
       "crewAIInc/crewAI": {
-        "stars": 61870,
+        "stars": 61915,
         "url": "https://github.com/crewAIInc/crewAI"
       },
       "bojieli/ai-agent-book": {
-        "stars": 61511,
+        "stars": 61542,
         "url": "https://github.com/bojieli/ai-agent-book"
       },
       "K-Dense-AI/scientific-agent-skills": {
-        "stars": 60540,
+        "stars": 60651,
         "url": "https://github.com/K-Dense-AI/scientific-agent-skills"
       },
       "aaif-goose/goose": {
-        "stars": 57650,
+        "stars": 57718,
         "url": "https://github.com/aaif-goose/goose"
       },
       "vercel-labs/agent-browser": {
-        "stars": 56268,
+        "stars": 56337,
         "url": "https://github.com/vercel-labs/agent-browser"
       },
       "FlowiseAI/Flowise": {
-        "stars": 55615,
+        "stars": 55618,
         "url": "https://github.com/FlowiseAI/Flowise"
       },
       "DavidHDev/react-bits": {
-        "stars": 54230,
+        "stars": 54319,
         "url": "https://github.com/DavidHDev/react-bits"
-      },
-      "sickn33/agentic-awesome-skills": {
-        "stars": 51490,
-        "url": "https://github.com/sickn33/agentic-awesome-skills"
       }
     },
     "LLM 应用": {
       "Shubhamsaboo/awesome-llm-apps": {
-        "stars": 148073,
+        "stars": 148175,
         "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
       },
       "rasbt/LLMs-from-scratch": {
-        "stars": 109968,
+        "stars": 110026,
         "url": "https://github.com/rasbt/LLMs-from-scratch"
       },
       "mlabonne/llm-course": {
-        "stars": 85727,
+        "stars": 85742,
         "url": "https://github.com/mlabonne/llm-course"
       },
       "Mintplex-Labs/anything-llm": {
-        "stars": 69218,
+        "stars": 69278,
         "url": "https://github.com/Mintplex-Labs/anything-llm"
       },
       "Lordog/dive-into-llms": {
-        "stars": 62328,
+        "stars": 62390,
         "url": "https://github.com/Lordog/dive-into-llms"
       },
       "AlexsJones/llmfit": {
-        "stars": 40613,
+        "stars": 41128,
         "url": "https://github.com/AlexsJones/llmfit"
       },
       "karpathy/LLM101n": {
-        "stars": 37497,
+        "stars": 37493,
         "url": "https://github.com/karpathy/LLM101n"
       },
       "datawhalechina/happy-llm": {
-        "stars": 35317,
+        "stars": 35326,
         "url": "https://github.com/datawhalechina/happy-llm"
       },
       "datawhalechina/self-llm": {
-        "stars": 32980,
+        "stars": 32991,
         "url": "https://github.com/datawhalechina/self-llm"
       },
       "karpathy/llm.c": {
-        "stars": 31706,
+        "stars": 31721,
         "url": "https://github.com/karpathy/llm.c"
       },
       "karpathy/llm-council": {
-        "stars": 27625,
+        "stars": 27661,
         "url": "https://github.com/karpathy/llm-council"
       },
       "Hannibal046/Awesome-LLM": {
-        "stars": 27550,
+        "stars": 27551,
         "url": "https://github.com/Hannibal046/Awesome-LLM"
       },
       "liguodongiot/llm-action": {
-        "stars": 25328,
+        "stars": 25333,
         "url": "https://github.com/liguodongiot/llm-action"
       },
       "datawhalechina/llm-cookbook": {
-        "stars": 25010,
+        "stars": 25015,
         "url": "https://github.com/datawhalechina/llm-cookbook"
       },
       "mlc-ai/mlc-llm": {
-        "stars": 23448,
+        "stars": 23462,
         "url": "https://github.com/mlc-ai/mlc-llm"
       },
       "AiHubCN/Awesome-Chinese-LLM": {
-        "stars": 22797,
+        "stars": 22795,
         "url": "https://github.com/AiHubCN/Awesome-Chinese-LLM"
       },
       "nashsu/llm_wiki": {
-        "stars": 22265,
+        "stars": 22284,
         "url": "https://github.com/nashsu/llm_wiki"
       },
       "mlc-ai/web-llm": {
-        "stars": 19463,
+        "stars": 19468,
         "url": "https://github.com/mlc-ai/web-llm"
       },
       "ZJU-LLMs/Foundations-of-LLMs": {
-        "stars": 18787,
+        "stars": 18790,
         "url": "https://github.com/ZJU-LLMs/Foundations-of-LLMs"
       },
       "wdndev/llm_interview_note": {
-        "stars": 15465,
+        "stars": 15462,
         "url": "https://github.com/wdndev/llm_interview_note"
       },
+      "mnfst/awesome-free-llm-apis": {
+        "stars": 15321,
+        "url": "https://github.com/mnfst/awesome-free-llm-apis"
+      },
       "Open-LLM-VTuber/Open-LLM-VTuber": {
-        "stars": 15295,
+        "stars": 15302,
         "url": "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber"
       },
       "NVIDIA/TensorRT-LLM": {
-        "stars": 15267,
+        "stars": 15274,
         "url": "https://github.com/NVIDIA/TensorRT-LLM"
       },
-      "mnfst/awesome-free-llm-apis": {
-        "stars": 15264,
-        "url": "https://github.com/mnfst/awesome-free-llm-apis"
-      },
       "llmware-ai/llmware": {
-        "stars": 14817,
+        "stars": 14819,
         "url": "https://github.com/llmware-ai/llmware"
       },
       "datawhalechina/llm-universe": {
-        "stars": 14385,
+        "stars": 14397,
         "url": "https://github.com/datawhalechina/llm-universe"
       }
     },
     "RAG 检索增强": {
       "infiniflow/ragflow": {
-        "stars": 95539,
+        "stars": 95566,
         "url": "https://github.com/infiniflow/ragflow"
       },
       "HKUDS/LightRAG": {
-        "stars": 41171,
+        "stars": 41184,
         "url": "https://github.com/HKUDS/LightRAG"
       },
       "microsoft/graphrag": {
-        "stars": 37064,
+        "stars": 37083,
         "url": "https://github.com/microsoft/graphrag"
       },
       "NirDiamant/RAG_Techniques": {
-        "stars": 30744,
+        "stars": 30748,
         "url": "https://github.com/NirDiamant/RAG_Techniques"
       },
       "ehl-markets/R2R": {
@@ -227,11 +227,11 @@
         "url": "https://github.com/ehl-markets/R2R"
       },
       "Azure-Samples/azure-search-openai-demo": {
-        "stars": 7817,
+        "stars": 7818,
         "url": "https://github.com/Azure-Samples/azure-search-openai-demo"
       },
       "weaviate/Verba": {
-        "stars": 7684,
+        "stars": 7682,
         "url": "https://github.com/weaviate/Verba"
       },
       "langflow-ai/openrag": {
@@ -239,11 +239,11 @@
         "url": "https://github.com/langflow-ai/openrag"
       },
       "GiovanniPasq/agentic-rag-for-dummies": {
-        "stars": 4424,
+        "stars": 4426,
         "url": "https://github.com/GiovanniPasq/agentic-rag-for-dummies"
       },
       "truefoundry/cognita": {
-        "stars": 4408,
+        "stars": 4409,
         "url": "https://github.com/truefoundry/cognita"
       },
       "mongodb-developer/GenAI-Showcase": {
@@ -251,7 +251,7 @@
         "url": "https://github.com/mongodb-developer/GenAI-Showcase"
       },
       "rag-web-ui/rag-web-ui": {
-        "stars": 3313,
+        "stars": 3314,
         "url": "https://github.com/rag-web-ui/rag-web-ui"
       },
       "NVIDIA/ChatRTX": {
@@ -263,7 +263,7 @@
         "url": "https://github.com/DEEP-PolyU/Awesome-GraphRAG"
       },
       "athina-ai/rag-cookbooks": {
-        "stars": 2585,
+        "stars": 2586,
         "url": "https://github.com/athina-ai/rag-cookbooks"
       },
       "Andrew-Jang/RAGHub": {
@@ -271,7 +271,7 @@
         "url": "https://github.com/Andrew-Jang/RAGHub"
       },
       "hymie122/RAG-Survey": {
-        "stars": 1786,
+        "stars": 1785,
         "url": "https://github.com/hymie122/RAG-Survey"
       },
       "asinghcsu/AgenticRAG-Survey": {
@@ -291,7 +291,7 @@
         "url": "https://github.com/jxzhangjhu/Awesome-LLM-RAG"
       },
       "jerry-ai-dev/MODULAR-RAG-MCP-SERVER": {
-        "stars": 1222,
+        "stars": 1225,
         "url": "https://github.com/jerry-ai-dev/MODULAR-RAG-MCP-SERVER"
       },
       "superlinear-ai/raglite": {
@@ -303,115 +303,115 @@
         "url": "https://github.com/pinecone-io/canopy"
       },
       "mrdbourke/simple-local-rag": {
-        "stars": 1027,
+        "stars": 1028,
         "url": "https://github.com/mrdbourke/simple-local-rag"
       }
     },
     "AI 编程": {
       "x1xhlol/system-prompts-and-models-of-ai-tools": {
-        "stars": 145157,
+        "stars": 145183,
         "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools"
       },
       "addyosmani/agent-skills": {
-        "stars": 124714,
+        "stars": 124961,
         "url": "https://github.com/addyosmani/agent-skills"
       },
-      "OpenMontageInc/OpenMontage": {
-        "stars": 87551,
-        "url": "https://github.com/OpenMontageInc/OpenMontage"
-      },
       "Fission-AI/OpenSpec": {
-        "stars": 77064,
+        "stars": 77147,
         "url": "https://github.com/Fission-AI/OpenSpec"
       },
       "zhaoxuya520/reverse-skill": {
-        "stars": 46314,
+        "stars": 46419,
         "url": "https://github.com/zhaoxuya520/reverse-skill"
       },
       "JCodesMore/ai-website-cloner-template": {
-        "stars": 41117,
+        "stars": 41154,
         "url": "https://github.com/JCodesMore/ai-website-cloner-template"
       },
       "TabbyML/tabby": {
-        "stars": 33934,
+        "stars": 33933,
         "url": "https://github.com/TabbyML/tabby"
       },
       "decolua/9router": {
-        "stars": 33440,
+        "stars": 33473,
         "url": "https://github.com/decolua/9router"
       },
       "tirth8205/code-review-graph": {
-        "stars": 33169,
+        "stars": 33182,
         "url": "https://github.com/tirth8205/code-review-graph"
       },
       "QwenLM/qwen-code": {
-        "stars": 31374,
+        "stars": 31399,
         "url": "https://github.com/QwenLM/qwen-code"
       },
       "rohitg00/agentmemory": {
-        "stars": 30924,
+        "stars": 30943,
         "url": "https://github.com/rohitg00/agentmemory"
       },
       "manaflow-ai/cmux": {
-        "stars": 29180,
+        "stars": 29198,
         "url": "https://github.com/manaflow-ai/cmux"
       },
       "OthmanAdi/planning-with-files": {
-        "stars": 28571,
+        "stars": 28595,
         "url": "https://github.com/OthmanAdi/planning-with-files"
       },
       "coleam00/Archon": {
-        "stars": 24116,
+        "stars": 24124,
         "url": "https://github.com/coleam00/Archon"
       },
       "greensock/gsap-skills": {
-        "stars": 19944,
+        "stars": 19994,
         "url": "https://github.com/greensock/gsap-skills"
       },
       "google/artemis": {
-        "stars": 19056,
+        "stars": 19093,
         "url": "https://github.com/google/artemis"
       },
       "labring/sealos": {
-        "stars": 18429,
+        "stars": 18431,
         "url": "https://github.com/labring/sealos"
       },
       "emcie-co/parlant": {
-        "stars": 18416,
+        "stars": 18422,
         "url": "https://github.com/emcie-co/parlant"
       },
+      "ersinkoc/phonebox": {
+        "stars": 16857,
+        "url": "https://github.com/ersinkoc/phonebox"
+      },
       "chenhg5/cc-connect": {
-        "stars": 16650,
+        "stars": 16659,
         "url": "https://github.com/chenhg5/cc-connect"
       },
       "GLips/Figma-Context-MCP": {
-        "stars": 16440,
+        "stars": 16445,
         "url": "https://github.com/GLips/Figma-Context-MCP"
-      },
-      "ersinkoc/phonebox": {
-        "stars": 16356,
-        "url": "https://github.com/ersinkoc/phonebox"
       },
       "plandex-ai/plandex": {
         "stars": 15939,
         "url": "https://github.com/plandex-ai/plandex"
       },
-      "gamedev-skills/awesome-gamedev-agent-skills": {
-        "stars": 15260,
-        "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
-      },
       "CodebuffAI/freebuff": {
-        "stars": 14699,
+        "stars": 14726,
         "url": "https://github.com/CodebuffAI/freebuff"
       },
       "AndyMik90/Aperant": {
         "stars": 14631,
         "url": "https://github.com/AndyMik90/Aperant"
+      },
+      "opencode-ai/opencode": {
+        "stars": 13953,
+        "url": "https://github.com/opencode-ai/opencode"
+      },
+      "coleam00/context-engineering-intro": {
+        "stars": 13927,
+        "url": "https://github.com/coleam00/context-engineering-intro"
       }
     },
     "文生图": {
       "CompVis/stable-diffusion": {
-        "stars": 73624,
+        "stars": 73622,
         "url": "https://github.com/CompVis/stable-diffusion"
       },
       "lucidrains/DALLE2-pytorch": {
@@ -427,19 +427,19 @@
         "url": "https://github.com/open-mmlab/mmagic"
       },
       "tencent-ailab/IP-Adapter": {
-        "stars": 6732,
+        "stars": 6733,
         "url": "https://github.com/tencent-ailab/IP-Adapter"
       },
       "lucidrains/DALLE-pytorch": {
-        "stars": 5626,
+        "stars": 5627,
         "url": "https://github.com/lucidrains/DALLE-pytorch"
       },
       "lucidrains/deep-daze": {
-        "stars": 4310,
+        "stars": 4308,
         "url": "https://github.com/lucidrains/deep-daze"
       },
       "Picsart-AI-Research/Text2Video-Zero": {
-        "stars": 4250,
+        "stars": 4251,
         "url": "https://github.com/Picsart-AI-Research/Text2Video-Zero"
       },
       "PixArt-alpha/PixArt-alpha": {
@@ -447,15 +447,15 @@
         "url": "https://github.com/PixArt-alpha/PixArt-alpha"
       },
       "lucidrains/big-sleep": {
-        "stars": 2574,
+        "stars": 2573,
         "url": "https://github.com/lucidrains/big-sleep"
       },
       "Yutong-Zhou-cv/Awesome-Text-to-Image": {
-        "stars": 2444,
+        "stars": 2445,
         "url": "https://github.com/Yutong-Zhou-cv/Awesome-Text-to-Image"
       },
       "jd-opensource/JoyAI-Image": {
-        "stars": 2245,
+        "stars": 2227,
         "url": "https://github.com/jd-opensource/JoyAI-Image"
       },
       "gligen/GLIGEN": {
@@ -467,11 +467,11 @@
         "url": "https://github.com/paarthneekhara/text-to-image"
       },
       "instantX-research/InstantStyle": {
-        "stars": 2023,
+        "stars": 2022,
         "url": "https://github.com/instantX-research/InstantStyle"
       },
       "adobe-research/custom-diffusion": {
-        "stars": 1979,
+        "stars": 1978,
         "url": "https://github.com/adobe-research/custom-diffusion"
       },
       "PixArt-alpha/PixArt-sigma": {
@@ -499,7 +499,7 @@
         "url": "https://github.com/poloclub/diffusiondb"
       },
       "autonomousvision/stylegan-t": {
-        "stars": 1192,
+        "stars": 1191,
         "url": "https://github.com/autonomousvision/stylegan-t"
       },
       "PRIV-Creation/Awesome-Controllable-T2I-Diffusion-Models": {
@@ -513,7 +513,7 @@
     },
     "文生视频": {
       "showlab/Tune-A-Video": {
-        "stars": 4346,
+        "stars": 4345,
         "url": "https://github.com/showlab/Tune-A-Video"
       },
       "aserbao/AndroidCamera": {
@@ -525,11 +525,11 @@
         "url": "https://github.com/FurkanGozukara/Stable-Diffusion"
       },
       "ffroliva/gflow-cli": {
-        "stars": 2246,
+        "stars": 2296,
         "url": "https://github.com/ffroliva/gflow-cli"
       },
       "Anil-matcha/Seedance-3-API": {
-        "stars": 2153,
+        "stars": 2154,
         "url": "https://github.com/Anil-matcha/Seedance-3-API"
       },
       "lucidrains/make-a-video-pytorch": {
@@ -561,7 +561,7 @@
         "url": "https://github.com/showlab/MotionDirector"
       },
       "FoundationVision/Waver": {
-        "stars": 954,
+        "stars": 955,
         "url": "https://github.com/FoundationVision/Waver"
       },
       "PKU-YuanGroup/ConsisID": {
@@ -581,7 +581,7 @@
         "url": "https://github.com/ExponentialML/Text-To-Video-Finetuning"
       },
       "mrbizarro/Phosphene": {
-        "stars": 641,
+        "stars": 660,
         "url": "https://github.com/mrbizarro/Phosphene"
       },
       "lucidrains/nuwa-pytorch": {
@@ -615,31 +615,31 @@
     },
     "语音合成 TTS": {
       "coqui-ai/TTS": {
-        "stars": 46338,
+        "stars": 46343,
         "url": "https://github.com/coqui-ai/TTS"
       },
       "index-tts/index-tts": {
-        "stars": 25564,
+        "stars": 25575,
         "url": "https://github.com/index-tts/index-tts"
       },
       "NVIDIA-NeMo/Speech": {
-        "stars": 18841,
+        "stars": 18844,
         "url": "https://github.com/NVIDIA-NeMo/Speech"
       },
       "k2-fsa/sherpa-onnx": {
-        "stars": 16618,
+        "stars": 16642,
         "url": "https://github.com/k2-fsa/sherpa-onnx"
       },
       "rany2/edge-tts": {
-        "stars": 12820,
+        "stars": 12832,
         "url": "https://github.com/rany2/edge-tts"
       },
       "moonshine-ai/moonshine": {
-        "stars": 11724,
+        "stars": 11728,
         "url": "https://github.com/moonshine-ai/moonshine"
       },
       "rhasspy/piper": {
-        "stars": 11347,
+        "stars": 11348,
         "url": "https://github.com/rhasspy/piper"
       },
       "mozilla/TTS": {
@@ -651,7 +651,7 @@
         "url": "https://github.com/jasonppy/VoiceCraft"
       },
       "Neywa-Labs/mlx-audio": {
-        "stars": 8436,
+        "stars": 8443,
         "url": "https://github.com/Neywa-Labs/mlx-audio"
       },
       "jaywalnut310/vits": {
@@ -659,7 +659,7 @@
         "url": "https://github.com/jaywalnut310/vits"
       },
       "myshell-ai/MeloTTS": {
-        "stars": 7748,
+        "stars": 7749,
         "url": "https://github.com/myshell-ai/MeloTTS"
       },
       "Zyphra/Zonos": {
@@ -667,11 +667,11 @@
         "url": "https://github.com/Zyphra/Zonos"
       },
       "OHF-Voice/piper1-gpl": {
-        "stars": 6633,
+        "stars": 6638,
         "url": "https://github.com/OHF-Voice/piper1-gpl"
       },
       "yl4579/StyleTTS2": {
-        "stars": 6395,
+        "stars": 6396,
         "url": "https://github.com/yl4579/StyleTTS2"
       },
       "snakers4/silero-models": {
@@ -679,7 +679,7 @@
         "url": "https://github.com/snakers4/silero-models"
       },
       "remsky/Kokoro-FastAPI": {
-        "stars": 5800,
+        "stars": 5803,
         "url": "https://github.com/remsky/Kokoro-FastAPI"
       },
       "WhisperSpeech/WhisperSpeech": {
@@ -687,15 +687,15 @@
         "url": "https://github.com/WhisperSpeech/WhisperSpeech"
       },
       "KoljaB/RealtimeTTS": {
-        "stars": 4069,
+        "stars": 4070,
         "url": "https://github.com/KoljaB/RealtimeTTS"
       },
       "pnnbao97/VieNeu-TTS": {
-        "stars": 3832,
+        "stars": 3846,
         "url": "https://github.com/pnnbao97/VieNeu-TTS"
       },
       "FluidInference/FluidAudio": {
-        "stars": 3407,
+        "stars": 3413,
         "url": "https://github.com/FluidInference/FluidAudio"
       },
       "MisoLabsAI/MisoTTS": {
@@ -717,39 +717,39 @@
     },
     "语音识别 STT": {
       "cjpais/Handy": {
-        "stars": 42532,
+        "stars": 42717,
         "url": "https://github.com/cjpais/Handy"
       },
       "mozilla/DeepSpeech": {
-        "stars": 26762,
+        "stars": 26763,
         "url": "https://github.com/mozilla/DeepSpeech"
       },
       "Evil0ctal/Douyin_TikTok_Download_API": {
-        "stars": 21915,
+        "stars": 21939,
         "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API"
       },
       "k2-fsa/sherpa-onnx": {
-        "stars": 16618,
+        "stars": 16642,
         "url": "https://github.com/k2-fsa/sherpa-onnx"
       },
       "moonshine-ai/moonshine": {
-        "stars": 11724,
+        "stars": 11728,
         "url": "https://github.com/moonshine-ai/moonshine"
       },
       "QuentinFuxa/WhisperLiveKit": {
-        "stars": 11455,
+        "stars": 11463,
         "url": "https://github.com/QuentinFuxa/WhisperLiveKit"
       },
       "KoljaB/RealtimeSTT": {
-        "stars": 10279,
+        "stars": 10282,
         "url": "https://github.com/KoljaB/RealtimeSTT"
       },
       "Neywa-Labs/mlx-audio": {
-        "stars": 8436,
+        "stars": 8443,
         "url": "https://github.com/Neywa-Labs/mlx-audio"
       },
       "buxuku/SmartSub": {
-        "stars": 6337,
+        "stars": 6348,
         "url": "https://github.com/buxuku/SmartSub"
       },
       "buriburisuri/speech-to-text-wavenet": {
@@ -757,7 +757,7 @@
         "url": "https://github.com/buriburisuri/speech-to-text-wavenet"
       },
       "off-grid-ai/OGAM": {
-        "stars": 3890,
+        "stars": 3898,
         "url": "https://github.com/off-grid-ai/OGAM"
       },
       "ufal/whisper_streaming": {
@@ -765,7 +765,7 @@
         "url": "https://github.com/ufal/whisper_streaming"
       },
       "FluidInference/FluidAudio": {
-        "stars": 3407,
+        "stars": 3413,
         "url": "https://github.com/FluidInference/FluidAudio"
       },
       "matthartman/ghost-pepper": {
@@ -781,11 +781,11 @@
         "url": "https://github.com/coqui-ai/STT"
       },
       "handy-computer/transcribe.cpp": {
-        "stars": 2295,
+        "stars": 2300,
         "url": "https://github.com/handy-computer/transcribe.cpp"
       },
       "techjarves/Portable-Local-Studio": {
-        "stars": 2209,
+        "stars": 2212,
         "url": "https://github.com/techjarves/Portable-Local-Studio"
       },
       "joshnewlan/say_what": {
@@ -793,7 +793,7 @@
         "url": "https://github.com/joshnewlan/say_what"
       },
       "TypeWhisper/typewhisper-mac": {
-        "stars": 1981,
+        "stars": 1987,
         "url": "https://github.com/TypeWhisper/typewhisper-mac"
       },
       "ideasman42/nerd-dictation": {
@@ -801,7 +801,7 @@
         "url": "https://github.com/ideasman42/nerd-dictation"
       },
       "antirez/voxtral.c": {
-        "stars": 1758,
+        "stars": 1759,
         "url": "https://github.com/antirez/voxtral.c"
       },
       "mkiol/dsnote": {
@@ -809,7 +809,7 @@
         "url": "https://github.com/mkiol/dsnote"
       },
       "amicalhq/amical": {
-        "stars": 1721,
+        "stars": 1726,
         "url": "https://github.com/amicalhq/amical"
       },
       "Robitx/gp.nvim": {
@@ -819,23 +819,23 @@
     },
     "向量数据库": {
       "pathwaycom/serviette": {
-        "stars": 58592,
+        "stars": 58586,
         "url": "https://github.com/pathwaycom/serviette"
       },
       "milvus-io/milvus": {
-        "stars": 46873,
+        "stars": 46880,
         "url": "https://github.com/milvus-io/milvus"
       },
       "qdrant/qdrant": {
-        "stars": 36039,
+        "stars": 36051,
         "url": "https://github.com/qdrant/qdrant"
       },
       "weaviate/weaviate": {
-        "stars": 16998,
+        "stars": 17000,
         "url": "https://github.com/weaviate/weaviate"
       },
       "alibaba/zvec": {
-        "stars": 16350,
+        "stars": 16354,
         "url": "https://github.com/alibaba/zvec"
       },
       "objectbox/objectbox-java": {
@@ -847,7 +847,7 @@
         "url": "https://github.com/cozodb/cozo"
       },
       "pashpashpash/vault-ai": {
-        "stars": 3382,
+        "stars": 3381,
         "url": "https://github.com/pashpashpash/vault-ai"
       },
       "hegelai/prompttools": {
@@ -855,11 +855,11 @@
         "url": "https://github.com/hegelai/prompttools"
       },
       "pinecone-io/examples": {
-        "stars": 3046,
+        "stars": 3047,
         "url": "https://github.com/pinecone-io/examples"
       },
       "VexDB-THU/VexDB-Lite": {
-        "stars": 2316,
+        "stars": 2245,
         "url": "https://github.com/VexDB-THU/VexDB-Lite"
       },
       "Mintplex-Labs/vector-admin": {
@@ -879,7 +879,7 @@
         "url": "https://github.com/skyzh/type-exercise-in-rust"
       },
       "milvus-io/pymilvus": {
-        "stars": 1429,
+        "stars": 1430,
         "url": "https://github.com/milvus-io/pymilvus"
       },
       "jdagdelen/hyperDB": {
@@ -887,11 +887,11 @@
         "url": "https://github.com/jdagdelen/hyperDB"
       },
       "endee-io/endee": {
-        "stars": 1279,
+        "stars": 1278,
         "url": "https://github.com/endee-io/endee"
       },
       "zilliztech/VectorDBBench": {
-        "stars": 1209,
+        "stars": 1208,
         "url": "https://github.com/zilliztech/VectorDBBench"
       },
       "philippgille/chromem-go": {
@@ -907,7 +907,7 @@
         "url": "https://github.com/epsilla-cloud/vectordb"
       },
       "jaredrhod/ai-memory-vault": {
-        "stars": 769,
+        "stars": 770,
         "url": "https://github.com/jaredrhod/ai-memory-vault"
       },
       "sdan/vlite": {
@@ -921,59 +921,59 @@
     },
     "MCP 生态": {
       "modelcontextprotocol/servers": {
-        "stars": 92865,
+        "stars": 92915,
         "url": "https://github.com/modelcontextprotocol/servers"
       },
       "modelcontextprotocol/python-sdk": {
-        "stars": 25151,
+        "stars": 25166,
         "url": "https://github.com/modelcontextprotocol/python-sdk"
       },
       "microsoft/mcp-for-beginners": {
-        "stars": 17864,
+        "stars": 17873,
         "url": "https://github.com/microsoft/mcp-for-beginners"
       },
       "modelcontextprotocol/typescript-sdk": {
-        "stars": 13915,
+        "stars": 13925,
         "url": "https://github.com/modelcontextprotocol/typescript-sdk"
       },
       "hangwin/mcp-chrome": {
-        "stars": 12587,
+        "stars": 12589,
         "url": "https://github.com/hangwin/mcp-chrome"
       },
       "tadata-org/fastapi_mcp": {
-        "stars": 12036,
+        "stars": 12037,
         "url": "https://github.com/tadata-org/fastapi_mcp"
       },
       "TykTechnologies/tyk": {
-        "stars": 10910,
+        "stars": 10911,
         "url": "https://github.com/TykTechnologies/tyk"
       },
       "modelcontextprotocol/modelcontextprotocol": {
-        "stars": 9913,
+        "stars": 9928,
         "url": "https://github.com/modelcontextprotocol/modelcontextprotocol"
       },
       "mark3labs/mcp-go": {
-        "stars": 9291,
+        "stars": 9293,
         "url": "https://github.com/mark3labs/mcp-go"
       },
       "lastmile-ai/mcp-agent": {
-        "stars": 8606,
+        "stars": 8605,
         "url": "https://github.com/lastmile-ai/mcp-agent"
       },
       "modelcontextprotocol/registry": {
-        "stars": 7569,
+        "stars": 7573,
         "url": "https://github.com/modelcontextprotocol/registry"
       },
       "jacob-bd/gemini-notebook-mcp-cli": {
-        "stars": 6730,
+        "stars": 6737,
         "url": "https://github.com/jacob-bd/gemini-notebook-mcp-cli"
       },
       "getsentry/MobileBuildMCP": {
-        "stars": 6648,
+        "stars": 6653,
         "url": "https://github.com/getsentry/MobileBuildMCP"
       },
       "54yyyu/zotero-mcp": {
-        "stars": 6429,
+        "stars": 6444,
         "url": "https://github.com/54yyyu/zotero-mcp"
       },
       "appcypher/awesome-mcp-servers": {
@@ -981,61 +981,61 @@
         "url": "https://github.com/appcypher/awesome-mcp-servers"
       },
       "executeautomation/mcp-playwright": {
-        "stars": 5685,
+        "stars": 5686,
         "url": "https://github.com/executeautomation/mcp-playwright"
       },
       "modelcontextprotocol/go-sdk": {
-        "stars": 5472,
+        "stars": 5477,
         "url": "https://github.com/modelcontextprotocol/go-sdk"
       },
       "nanbingxyz/5ire": {
-        "stars": 5383,
+        "stars": 5384,
         "url": "https://github.com/nanbingxyz/5ire"
       },
       "modelcontextprotocol/csharp-sdk": {
-        "stars": 4684,
+        "stars": 4691,
         "url": "https://github.com/modelcontextprotocol/csharp-sdk"
       },
       "wong2/awesome-mcp-servers": {
-        "stars": 4427,
+        "stars": 4428,
         "url": "https://github.com/wong2/awesome-mcp-servers"
       },
       "Pimzino/spec-workflow-mcp": {
-        "stars": 4304,
+        "stars": 4303,
         "url": "https://github.com/Pimzino/spec-workflow-mcp"
       },
       "modelcontextprotocol/rust-sdk": {
-        "stars": 4227,
+        "stars": 4237,
         "url": "https://github.com/modelcontextprotocol/rust-sdk"
       },
-      "microsoft/mcp": {
-        "stars": 3939,
-        "url": "https://github.com/microsoft/mcp"
-      },
       "mixelpixx/KiCAD-MCP-Server": {
-        "stars": 3939,
+        "stars": 3953,
         "url": "https://github.com/mixelpixx/KiCAD-MCP-Server"
       },
+      "microsoft/mcp": {
+        "stars": 3942,
+        "url": "https://github.com/microsoft/mcp"
+      },
       "modelcontextprotocol/java-sdk": {
-        "stars": 3779,
+        "stars": 3776,
         "url": "https://github.com/modelcontextprotocol/java-sdk"
       }
     },
     "工作流自动化": {
       "n8n-io/n8n": {
-        "stars": 214132,
+        "stars": 214256,
         "url": "https://github.com/n8n-io/n8n"
       },
       "activepieces/activepieces": {
-        "stars": 26092,
+        "stars": 26119,
         "url": "https://github.com/activepieces/activepieces"
       },
       "automatisch/automatisch": {
-        "stars": 14047,
+        "stars": 14045,
         "url": "https://github.com/automatisch/automatisch"
       },
       "ATH-MaaS/ComfyUI-Copilot": {
-        "stars": 5614,
+        "stars": 5615,
         "url": "https://github.com/ATH-MaaS/ComfyUI-Copilot"
       },
       "iflow-ai/iflow-cli": {
@@ -1087,23 +1087,23 @@
         "url": "https://github.com/bytechefhq/bytechef"
       },
       "rush86999/atom": {
-        "stars": 914,
+        "stars": 915,
         "url": "https://github.com/rush86999/atom"
-      },
-      "Dong90/oh-my-taiyiforge": {
-        "stars": 857,
-        "url": "https://github.com/Dong90/oh-my-taiyiforge"
       },
       "aelassas/wexflow": {
         "stars": 848,
         "url": "https://github.com/aelassas/wexflow"
+      },
+      "Dong90/oh-my-taiyiforge": {
+        "stars": 789,
+        "url": "https://github.com/Dong90/oh-my-taiyiforge"
       },
       "8gears/n8n-helm-chart": {
         "stars": 709,
         "url": "https://github.com/8gears/n8n-helm-chart"
       },
       "henrydaum/second-brain": {
-        "stars": 694,
+        "stars": 695,
         "url": "https://github.com/henrydaum/second-brain"
       },
       "alferov/awesome-gulp": {
@@ -1127,7 +1127,7 @@
   "hn": {
     "AI Agent": {
       "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors": {
-        "points": 677
+        "points": 702
       },
       "Restricting AI agents in mobile operating systems platforms from capturing data": {
         "points": 585
@@ -1147,14 +1147,14 @@
       "Pandex – Official European Law for AI Agents, over MCP": {
         "points": 141
       },
+      "Brazil's Nubank will provide an MCP server for AI agents": {
+        "points": 120
+      },
       "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading": {
-        "points": 103
+        "points": 108
       },
       "Crowdsourcing AI Agents to Solve P Equals NP": {
         "points": 95
-      },
-      "Launch HN: Maritime (YC F26) – A managed cloud for production AI agents": {
-        "points": 60
       }
     },
     "LLM 应用": {
@@ -1216,22 +1216,28 @@
       "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell": {
         "points": 13
       },
+      "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch": {
+        "points": 10
+      },
       "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents": {
         "points": 9
       },
       "The Superpowers plugin is probably making your AI coding agent worse": {
         "points": 9
-      },
-      "pi_agent_rust – Native AI coding agent CLI written in Rust": {
-        "points": 8
       }
     },
     "文生图": {
       "Show HN: A logic puzzle game where you guide lasers with mirrors and portals": {
-        "points": 152
+        "points": 182
+      },
+      "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU": {
+        "points": 179
       },
       "Show HN: Minimail – A Gmail client for multiple accounts and AI agents": {
         "points": 58
+      },
+      "One-shot fifteen minute game creation as an AI benchmark": {
+        "points": 36
       },
       "Google Maps vector logo is 4,303,109 bytes": {
         "points": 7
@@ -1244,8 +1250,8 @@
       "Show HN: AI tools that run in browser via WebGPU with no uploads": {
         "points": 40
       },
-      "Please Just Text Me – reply to voice message with a typing video": {
-        "points": 12
+      "One-shot fifteen minute game creation as an AI benchmark": {
+        "points": 36
       },
       "Show HN: Tacit, silent speech headphones that work without calibration": {
         "points": 12
@@ -1261,6 +1267,9 @@
       }
     },
     "语音合成 TTS": {
+      "Tell HN: Ten years ago I asked HN for help": {
+        "points": 1552
+      },
       "Show HN: AI tools that run in browser via WebGPU with no uploads": {
         "points": 40
       },
@@ -1275,6 +1284,12 @@
       }
     },
     "语音识别 STT": {
+      "Tell HN: Ten years ago I asked HN for help": {
+        "points": 1552
+      },
+      "Show HN: Cekura – Benchmarking emotional intelligence in voice AI": {
+        "points": 82
+      },
       "Show HN: AI tools that run in browser via WebGPU with no uploads": {
         "points": 40
       },
@@ -1295,76 +1310,57 @@
     },
     "MCP 生态": {},
     "工作流自动化": {
+      "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web": {
+        "points": 80
+      },
       "Show HN: Pump Up – Build agentic workflows to grow your startup": {
         "points": 20
       },
       "Show HN: Regentis – A self-learning process mining model": {
         "points": 9
-      },
-      "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs": {
-        "points": 7
-      },
-      "Show HN: Gitfold – every Git branch as a folder, ready in a second": {
-        "points": 6
       }
     }
   },
   "showhn": {
-    "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it": {
-      "points": 554,
-      "url": "https://defyallchallenges.com/"
-    },
     "Show HN: I built a retro game console for my kids": {
-      "points": 408,
+      "points": 410,
       "url": "https://simedw.com/2026/12/10/skiva-retro-console/"
     },
     "Show HN: Building a peer to peer \"internet\"": {
-      "points": 234,
+      "points": 235,
       "url": "https://github.com/plainprince/pwb"
     },
+    "Show HN: Grad – open-source post-training stack for developers": {
+      "points": 218,
+      "url": "https://github.com/gradiated/grad"
+    },
     "Show HN: No Slop UI": {
-      "points": 205,
+      "points": 216,
       "url": "https://no-slop-ui.dev/"
     },
-    "Show HN: Gaussian Splat of a Blue Morpho Didius": {
-      "points": 198,
-      "url": "https://superspl.at/scene/5a0f9818"
-    },
     "Show HN: A logic puzzle game where you guide lasers with mirrors and portals": {
-      "points": 152,
+      "points": 182,
       "url": "https://lasergrid.app/?from=rd-hn2"
     },
-    "Show HN: A map of where your savings would last a lifetime": {
-      "points": 133,
-      "url": "https://wheretoretire.app"
-    },
     "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus": {
-      "points": 132,
+      "points": 137,
       "url": "https://github.com/tuct/alpstuga-esphome"
     },
     "Show HN: Turning an old iPad into an always-on wall dashboard": {
-      "points": 113,
+      "points": 115,
       "url": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html"
     },
-    "Show HN: A mashup between array-oriented lang and Korean Hangul": {
-      "points": 112,
-      "url": "https://garo-lang.interjectedfuture.com/"
-    },
     "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting": {
-      "points": 107,
+      "points": 108,
       "url": "https://seg6.space/underlay/"
     },
-    "Show HN: AI Era: an open timeline of artificial intelligence since 1700": {
-      "points": 100,
-      "url": "https://eraofai.org/"
-    },
     "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch": {
-      "points": 99,
+      "points": 103,
       "url": "https://github.com/Azzurriii/egron"
     },
-    "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows": {
-      "points": 84,
-      "url": "https://postbirdapp.com/"
+    "Show HN: AI Era: an open timeline of artificial intelligence since 1700": {
+      "points": 102,
+      "url": "https://eraofai.org/"
     },
     "Show HN: Cekura – Benchmarking emotional intelligence in voice AI": {
       "points": 82,
@@ -1378,29 +1374,33 @@
       "points": 65,
       "url": "https://www.isochrone.dk/"
     },
+    "Show HN: Pomar – Small, fast compiling, system programming language": {
+      "points": 63,
+      "url": "https://bbodi.github.io/pomarlang/"
+    },
+    "Show HN: Muscle.fyi – a 3D atlas of muscles and the exercises that work them": {
+      "points": 60,
+      "url": "https://muscle.fyi/"
+    },
     "Show HN: GitHub Unwrapped – any GitHub profile as an animated story, no login": {
       "points": 59,
       "url": "https://github-unwrapped.netlify.app"
-    },
-    "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code": {
-      "points": 58,
-      "url": "https://getfrostbyte.dev/?via=hn"
-    },
-    "Show HN: Minimail – A Gmail client for multiple accounts and AI agents": {
-      "points": 58,
-      "url": "https://github.com/riseandignite/minimail"
-    },
-    "Show HN: Muscle.fyi – a 3D atlas of muscles and the exercises that work them": {
-      "points": 57,
-      "url": "https://muscle.fyi/"
     },
     "Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js": {
       "points": 53,
       "url": "https://github.com/ch-bas/rocketbox-threejs"
     },
-    "Show HN: I built a Simulink alternative that runs in the browser": {
-      "points": 43,
-      "url": "https://modeloop.app/"
+    "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg": {
+      "points": 53,
+      "url": "https://github.com/gnawbit/tabretake"
+    },
+    "Show HN: Polyhedron nets, rearrange and fold in SVG+JS": {
+      "points": 52,
+      "url": "https://erdos.dev/polyhedra/#cuboctahedron"
+    },
+    "Show HN: Clackety – Mechanical keyboard sounds for the web": {
+      "points": 49,
+      "url": "https://clackety.hunvreus.workers.dev/"
     },
     "Show HN: Hacker News Power Tools": {
       "points": 41,
@@ -1410,33 +1410,41 @@
       "points": 40,
       "url": "https://nearauth.ai/continuous-authentication"
     },
-    "Show HN: Clackety – Mechanical keyboard sounds for the web": {
-      "points": 37,
-      "url": "https://clackety.hunvreus.workers.dev/"
+    "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server": {
+      "points": 40,
+      "url": "https://github.com/JustDashboard/Just-Dashboard"
+    },
+    "Show HN: QR Torture Lab – 112 simulated QR code stress tests": {
+      "points": 38,
+      "url": "https://threedollarqrcode.com/qr-print-lab/"
     },
     "Show HN: Canaryfile. Post-quantum E2EE file sending": {
       "points": 34,
       "url": "https://canaryfile.com"
     },
-    "Show HN: Just Dashboard – a self-hosted control panel for a single Linux server": {
-      "points": 30,
-      "url": "https://github.com/JustDashboard/Just-Dashboard"
+    "Show HN: An open-source linter for SKILL.md where every rule quotes the docs": {
+      "points": 34,
+      "url": "https://github.com/skillland-io/skill-validator"
     },
     "Show HN: Offidia – Offline Notion alternative in a single HTML file": {
-      "points": 30,
+      "points": 31,
       "url": "https://github.com/cr545l/offidia"
     },
-    "Show HN: Trained a 2B LLM for multilingual grammar checking": {
-      "points": 26,
-      "url": "https://github.com/arnaudsm/Relecture"
+    "Show HN: SVG that boots Linux": {
+      "points": 29,
+      "url": "https://svglinux.pages.dev"
+    },
+    "Show HN: Luciferin, high-performance ambient lighting for PCs, TVs and consoles": {
+      "points": 28,
+      "url": "https://github.com/sblantipodi/firefly_luciferin"
+    },
+    "Show HN: Factorio-Like with Unreliable Components": {
+      "points": 27,
+      "url": "https://think-twice.me/public/rely/beta/"
     },
     "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)": {
       "points": 25,
       "url": "https://rdui.app"
-    },
-    "Show HN: Factorio-Like with Unreliable Components": {
-      "points": 23,
-      "url": "https://think-twice.me/public/rely/beta/"
     },
     "Show HN: Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine": {
       "points": 23,
@@ -1451,37 +1459,41 @@
       "url": "https://github.com/victorcarrico/oiapeda"
     },
     "Show HN: A robot that physically operate an iPhone": {
-      "points": 19,
+      "points": 21,
       "url": "https://github.com/physiclaw/PhysiClaw"
     },
     "Show HN: I rebuilt Haraka, my programmable mail server, as a full mail suite": {
       "points": 19,
       "url": "https://harakamail.com"
     },
+    "Show HN: My experiment in adapting HackerTube's model to other fields": {
+      "points": 19,
+      "url": "https://producertube.org/"
+    },
     "Show HN: The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers": {
       "points": 18,
       "url": "https://thestickerkitchen.com"
     },
-    "Show HN: My experiment in adapting HackerTube's model to other fields": {
+    "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)": {
       "points": 18,
-      "url": "https://producertube.org/"
+      "url": "https://github.com/cleett/amda"
     },
-    "Show HN: A modeling kernel for architecture based on paper surfaces, built solo": {
-      "points": 16,
-      "url": "https://commonplace-technologies.github.io/kernel/testbed/"
+    "Show HN: LionSQL, SQL Server and PostgreSQL compatible single binary server": {
+      "points": 17,
+      "url": "https://lionsql.com/"
     }
   },
   "producthunt": {
     "Buffy by Freebuff": {
-      "votes": 613,
+      "votes": 638,
       "url": "https://www.producthunt.com/products/freebuff-2"
     },
     "Bond": {
-      "votes": 564,
+      "votes": 566,
       "url": "https://www.producthunt.com/products/bond-12"
     },
     "hiCreator": {
-      "votes": 558,
+      "votes": 560,
       "url": "https://www.producthunt.com/products/hicreator"
     },
     "RankSpot": {
@@ -1489,7 +1501,7 @@
       "url": "https://www.producthunt.com/products/rankspot/launches/rankspot-2"
     },
     "Kilo Desktop": {
-      "votes": 458,
+      "votes": 464,
       "url": "https://www.producthunt.com/products/kilocode"
     },
     "Hub": {
@@ -1505,16 +1517,20 @@
       "url": "https://www.producthunt.com/products/creatify/launches/creatify-max"
     },
     "Rook for Agent Assurance": {
-      "votes": 435,
+      "votes": 434,
       "url": "https://www.producthunt.com/products/lambdatest"
     },
     "Letter Visitors": {
       "votes": 434,
       "url": "https://www.producthunt.com/products/visitors/launches/letter-visitors"
     },
-    "Rakazo": {
-      "votes": 422,
-      "url": "https://www.producthunt.com/products/rakazo/launches/rakazo-2"
+    "own.page 2.0": {
+      "votes": 429,
+      "url": "https://www.producthunt.com/products/own-page"
+    },
+    "Claude Duet": {
+      "votes": 407,
+      "url": "https://www.producthunt.com/products/claude"
     },
     "S.Space": {
       "votes": 403,
@@ -1524,33 +1540,29 @@
       "votes": 401,
       "url": "https://www.producthunt.com/products/soduwork"
     },
-    "Claude Duet": {
-      "votes": 400,
-      "url": "https://www.producthunt.com/products/claude"
-    },
     "Solid": {
-      "votes": 399,
+      "votes": 400,
       "url": "https://www.producthunt.com/products/solid-3"
     },
     "TestSprite 4.0": {
       "votes": 389,
       "url": "https://www.producthunt.com/products/testsprite/launches/testsprite-4-0"
     },
+    "PixVerse V7": {
+      "votes": 382,
+      "url": "https://www.producthunt.com/products/pixverse"
+    },
     "Obvious": {
-      "votes": 378,
-      "url": "https://www.producthunt.com/products/obvious"
+      "votes": 380,
+      "url": "https://www.producthunt.com/products/obvious/launches/obvious"
     },
     "Mira": {
-      "votes": 376,
+      "votes": 373,
       "url": "https://www.producthunt.com/products/mirasim"
     },
     "Voice Cursor": {
       "votes": 372,
       "url": "https://www.producthunt.com/products/voice-cursor/launches/voice-cursor"
-    },
-    "Rankhog": {
-      "votes": 371,
-      "url": "https://www.producthunt.com/products/rankhog/launches/rankhog"
     }
   }
 }
